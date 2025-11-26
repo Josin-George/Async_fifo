@@ -1,0 +1,12 @@
+0.7
+2020.2
+Dec 15 2024
+09:05:09
+C:/Users/lenovo/Downloads/Vivado/async_fifo/async_fifo.sim/sim_1/behav/xsim/glbl.v,1724786425,verilog,,,,glbl,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo.v,1762493207,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_empty.v,,fifo,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_empty.v,1762493309,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_full.v,,fifo_empty,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_full.v,1762493353,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_mem.v,,fifo_full,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_mem.v,1762493259,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/reset_sync.v,,fifo_mem,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_tb.v,1762493654,verilog,,,,fifo_tb,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/reset_sync.v,1762493398,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/sync_ptr_clx.v,,reset_sync,,,,,,,,
+C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/sync_ptr_clx.v,1762493462,verilog,,C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_tb.v,,sync_ptr_clx,,,,,,,,

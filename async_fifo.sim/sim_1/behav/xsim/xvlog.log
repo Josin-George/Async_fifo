@@ -1,0 +1,16 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_empty.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_empty
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_full.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_full
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_mem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_mem
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/reset_sync.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module reset_sync
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/sync_ptr_clx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sync_ptr_clx
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module fifo_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lenovo/Downloads/Vivado/async_fifo/async_fifo.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

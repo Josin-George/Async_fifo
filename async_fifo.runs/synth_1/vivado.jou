@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.1 (64-bit)
+# SW Build 5266912 on Sun Dec 15 09:03:24 MST 2024
+# IP Build 5264866 on Sun Dec 15 16:27:47 MST 2024
+# SharedData Build 5264680 on Wed Dec 11 12:48:36 MST 2024
+# Start of session at: Wed Nov 26 18:30:48 2025
+# Process ID         : 9276
+# Current directory  : C:/Users/lenovo/Downloads/Vivado/async_fifo/async_fifo.runs/synth_1
+# Command line       : vivado.exe -log fifo_tb.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fifo_tb.tcl
+# Log file           : C:/Users/lenovo/Downloads/Vivado/async_fifo/async_fifo.runs/synth_1/fifo_tb.vds
+# Journal file       : C:/Users/lenovo/Downloads/Vivado/async_fifo/async_fifo.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-8U727N7O
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 5600H with Radeon Graphics         
+# CPU Frequency      : 3294 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 6287 MB
+# Swap memory        : 11811 MB
+# Total Virtual      : 18098 MB
+# Available Virtual  : 3653 MB
+#-----------------------------------------------------------
+source fifo_tb.tcl -notrace

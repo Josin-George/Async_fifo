@@ -1,0 +1,15 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_empty.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_full.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_mem.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/reset_sync.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/sync_ptr_clx.v" \
+"../../../../../../../OneDrive/Desktop/My_Documents/programming/Verilog/async_fifo/fifo_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
